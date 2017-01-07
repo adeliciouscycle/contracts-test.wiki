@@ -26,5 +26,4 @@ Useful/relevant articles are:
 
 On changing markdown to docx for execution:
 1. https://github.com/seriesseed/equity/issues/24 - from which: https://github.com/CommonForm/commonform-docx
-
- 
+2. References to Pandoc in https://github.com/seriesseed/equity/issues/24
