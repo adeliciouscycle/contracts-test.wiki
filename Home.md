@@ -1,0 +1,7 @@
+This is a **test contract** to test some _ideas_ about how I could use GitHub to automate and manage production of contracts, and manage technical changes amongst multiple similar contracts which differ in key areas.
+
+Issues discovered so far are:
+
+1. Forking doesn't work on your own repos.
+2. Keeping a fork synced with the source requires command line skillz; this is not ideal for wider adoption
+1. The branching system doesn't seem designed to cope with multiple similar versions; it seems based on an assumption that there will always be a master and everything will ultimately be synced back to one master.
