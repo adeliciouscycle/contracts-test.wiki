@@ -6,4 +6,4 @@ Issues discovered so far are:
 2. Keeping a fork synced with the source requires command line skillz; this is not ideal for wider adoption in a legal organisation
 1. The branching system doesn't seem designed to cope with multiple similar versions; it seems based on an assumption that there will always be a master and everything will ultimately be synced back to one master.
 9. How would you create something sensible to customise the contract for each counterparty, with private details? That seems super difficult and not what the system's designed for.
->One idea: ["Create a non-public branch for each client and fill in the details: names, rates, specific terms"](https://github.com/danielbeardsley/service_contracts) 
+>One idea ["Create a non-public branch for each client and fill in the details: names, rates, specific terms"](https://github.com/danielbeardsley/service_contracts) 
