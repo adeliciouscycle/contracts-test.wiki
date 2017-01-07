@@ -7,14 +7,13 @@ Issues discovered so far are:
 1. The branching system doesn't seem designed to cope with multiple similar versions; it seems based on an assumption that there will always be a master and everything will ultimately be synced back to one master.
 9. How would you create something sensible to customise the contract for each counterparty, with private details? That seems super difficult and not what the system's designed for. One idea: ["Create a non-public branch for each client and fill in the details: names, rates, specific terms"](https://github.com/danielbeardsley/service_contracts) 
 111. It seems almost impossible to code in a sensible way in markdown within Git - looks as though that's reserved for comments, etc, rather than the code which is part of the commit tree.
+5. [Markdown is not very specific](https://github.com/seriesseed/equity/issues/24) when it comes to marking subparagraphs, schedules, exhibits (i.e. is it a schedule to the exhibit or a schedule to the document), and cross-references in long, complex documents. Word is better for this. One way forward is simplification of the underlying agreement - but that's not always possible.
 
 Other people using GitHub for contracts are:
 
-2. https://github.com/seriesseed/equity
+2. https://github.com/seriesseed/equity (Probably the most developed/useful)
 1. https://github.com/twitter/innovators-patent-agreement
 6. https://github.com/danielbeardsley/service_contracts
-
-
 
 
 Useful/relevant articles are:
@@ -22,5 +21,10 @@ Useful/relevant articles are:
 1. [Your Startup’s Legal Docs: Now on GitHub](https://www.wired.com/2013/03/series-seed/)
 1. [From Client to Colleague: Why lawyers should become more like coders
 ](http://www.legal500.com/assets/pages/gc/summer-2015/business-thinking-github.html#sthash.rLUSKk9V.Dz675AOX.dpbs)
-1. Twitter's Innovator Patent Agreement: [Wired](https://www.wired.com/2013/02/twitters-ingenious-solution-to-the-patent-problem-let-inventors-control-the-patents/), [Twitter blog](https://blog.twitter.com/2012/introducing-the-innovator-s-patent-agreement) [
+1. Twitter's Innovator Patent Agreement: [Wired](https://www.wired.com/2013/02/twitters-ingenious-solution-to-the-patent-problem-let-inventors-control-the-patents/), [Twitter blog](https://blog.twitter.com/2012/introducing-the-innovator-s-patent-agreement) 
+
+
+On changing markdown to docx for execution:
+1. https://github.com/seriesseed/equity/issues/24 - from which: https://github.com/CommonForm/commonform-docx
+
  
