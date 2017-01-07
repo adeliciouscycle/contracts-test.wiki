@@ -11,4 +11,11 @@ Issues discovered so far are:
 Other people using GitHub for contracts are:
 
 1. https://github.com/danielbeardsley/service_contracts
+
+
+Useful/relevant articles are:
+
+1. [Your Startup’s Legal Docs: Now on GitHub](https://www.wired.com/2013/03/series-seed/)
+1. [From Client to Colleague: Why lawyers should become more like coders
+](http://www.legal500.com/assets/pages/gc/summer-2015/business-thinking-github.html#sthash.rLUSKk9V.Dz675AOX.dpbs)
  
