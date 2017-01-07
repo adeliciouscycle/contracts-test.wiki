@@ -20,4 +20,5 @@ Useful/relevant articles are:
 1. [Your Startup’s Legal Docs: Now on GitHub](https://www.wired.com/2013/03/series-seed/)
 1. [From Client to Colleague: Why lawyers should become more like coders
 ](http://www.legal500.com/assets/pages/gc/summer-2015/business-thinking-github.html#sthash.rLUSKk9V.Dz675AOX.dpbs)
+1. Twitter's Innovator Patent Agreement: [Wired](https://www.wired.com/2013/02/twitters-ingenious-solution-to-the-patent-problem-let-inventors-control-the-patents/) [Twitter blog](https://blog.twitter.com/2012/introducing-the-innovator-s-patent-agreement) [
  
