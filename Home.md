@@ -10,8 +10,10 @@ Issues discovered so far are:
 
 Other people using GitHub for contracts are:
 
-1. https://github.com/danielbeardsley/service_contracts
 2. https://github.com/seriesseed/equity
+1. https://github.com/twitter/innovators-patent-agreement
+6. https://github.com/danielbeardsley/service_contracts
+
 
 
 
