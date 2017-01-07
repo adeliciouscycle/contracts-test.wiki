@@ -11,6 +11,8 @@ Issues discovered so far are:
 Other people using GitHub for contracts are:
 
 1. https://github.com/danielbeardsley/service_contracts
+2. https://github.com/seriesseed/equity
+
 
 
 Useful/relevant articles are:
